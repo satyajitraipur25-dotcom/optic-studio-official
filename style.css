@@ -1,0 +1,485 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Barrio&family=Boldonse&family=Chelsea+Market&family=Merienda:wght@300..900&family=Mouse+Memoirs&family=Ranchers&family=Walter+Turncoat&display=swap');
+
+
+
+body {
+    background: black;
+    color: rgb(255, 255, 255);
+    overflow-x: hidden;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    border-radius: 0 0 8px 8px;
+}
+
+.logo {
+    font-family: Boldonse;
+    text-transform: uppercase;
+    font-weight: bold;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.site-logo {
+    width: 25px;
+    height: 25px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+}
+
+.site-name {
+    font-size: 34px;
+    color: rgb(251, 255, 0);
+    text-shadow: 1px 1px rgb(0, 0, 0);
+    font-family: barrio;
+}
+.nav-ul {
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    font-family: Walter Turncoat;
+}
+
+/* nav bar */
+
+nav {
+    position: fixed;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 50px 5%;
+    background: rgba(69, 59, 59, 0.538);
+    gap: 20px;
+    font-size: 18px;
+    z-index: 999;
+    height: 50px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+
+}
+
+nav a {
+    text-decoration: none;
+
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: rgb(229, 255, 137);
+}
+
+.hero {
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 10%;
+    perspective: 1000px;
+    animation: float 6s ease-in-out infinite;
+}
+   
+.animated-text {
+        font-size: 2.5rem;
+        font-weight: bold;
+        opacity: 0; /* Start invisible */
+        animation: slideFadeIn 2s ease-out forwards;
+    }
+
+
+.hero h1 {
+    font-size: 85px;
+    margin-bottom: 20px;
+    padding: 0% 10px;
+    font-family: Barrio;
+    
+}
+
+ @keyframes  slideFadeIn{
+        0% {
+            transform: translatey(-50px);
+            opacity: 0;
+        }
+        100% {
+            transform: translatey(0);
+            opacity: 1;
+        }
+    }
+
+.hero span {
+    color: rgb(251, 255, 0);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.hero p {
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 0px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    font-family: Merienda;
+}
+.animated-text1 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        opacity: 0; /* Start invisible */
+        animation: slideFadeIn 2s ease-out forwards;
+        animation-delay: 0.3s; /* Delay the animation */
+    }
+
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.btn1 {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #FFD000;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 0 15px #FFD000;
+    text-align: center;
+    gap: 20px;
+    text-decoration: none;
+    font-family: Walter Turncoat;
+
+}
+
+.btn2 {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #FFD000;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 0 15px #FFD000;
+    text-align: center;
+    gap: 20px;
+    text-decoration: none;
+    font-family: Walter Turncoat;
+}
+
+.btn3 {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #FFD000;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 0 15px #FFD000;
+    text-align: center;
+    gap: 20px;
+    text-decoration: none;
+    font-family: Walter Turncoat;
+}
+
+.btn1:hover {
+    background: #FFD000;
+    color: black;
+    box-shadow: 0 0 25px #FFD000;
+}
+
+.btn2:hover {
+    background: #FFD000;
+    color: black;
+    box-shadow: 0 0 25px #FFD000;
+}
+
+.btn3:hover {
+    background: #FFD000;
+    color: black;
+    box-shadow: 0 0 25px #FFD000;
+    transition: 0.4s;
+}
+
+/* thumnails */
+.mythumbnail {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 50px;
+    transform: matrix3d;
+    margin-bottom: 30px;
+    transition: transform 0.1s;
+    font-family: Chelsea Market;
+
+
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+
+.thumbnail {
+    height: 200px;
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    transition: transform 0.3s;
+}
+
+
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumbnail:hover {
+    transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+    box-shadow: 0 25px 40px rgba(255, 208, 0, 0.3);
+}
+
+/* pricing */
+
+.pricing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 50px;
+    text-transform: capitalize;
+    display: flex;
+    gap: 20px;
+    padding: 0px 30%;
+    font-family: Chelsea Market;
+    margin-bottom: 30px;
+
+}
+
+.allpricing {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 0 30%;
+    place-items: center;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.pricing-item1 {
+    background-color: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: Merienda;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pricing-item2 {
+    background-color: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: Merienda;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pricing-item3 {
+    background-color: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: Merienda;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.order {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    transition: 0.3s;
+    padding: 14px 30px;
+    background-color: yellow;
+    font-family: Walter Turncoat;
+    border-radius: 10px;
+}
+
+.order:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff0000;
+    color: rgb(140, 3, 3);
+}
+
+
+.contactus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 50px;
+
+}
+
+.contactus a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 28px;
+    transition: 0.3s;
+    padding: 14px 30px;
+    background-color: yellow;
+    font-family: Walter Turncoat;
+    border-radius: 10px;
+}
+
+.contactus a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #1aff00;
+    color: rgb(41, 140, 3);
+}
+
+.reviews {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 50px;
+    margin-bottom: 30px;
+    font-family: Chelsea Market;
+}
+
+.review-all {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    transition: 0.3s;
+    padding: 24px 40px;
+    font-family: Merienda;
+
+}
+
+.review-all:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ffd8d8;
+    color: rgb(238, 230, 8);
+}
+
+
+
+
+.knownsoftwarer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 50px;
+    text-transform: capitalize;
+    font-family: Chelsea Market;
+    margin-bottom: 30px;
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0px;
+    padding: 0 30%;
+    place-items: center;
+}
+
+.logo1 {
+    width: auto;
+    height: 200px;
+}
+
+.logo2 {
+    width: auto;
+    height: 150px;
+}
+
+.tm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 50px;
+    text-transform: capitalize;
+    font-family: Chelsea Market;
+    margin-bottom: 30px;
+}
+
+.policy {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    transition: 0.3s;
+    padding: 24px 40px;
+    font-family: Merienda;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+
+}
+
+.policy:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ffd8d8;
+    color: rgba(8, 219, 238, 0.956);
+}
+
+.os {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 50px;
+    text-transform: capitalize;
+}
+
+.pp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 50px;
+    text-transform: capitalize;
+    font-family: Chelsea Market;
+    margin-bottom: 30px;
+}
+
+.privacy-content {
+    padding: 0 20%;
+    text-align: center;
+    font-family: Merienda;
+}
