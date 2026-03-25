@@ -1,6 +1,35 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Barrio&family=Boldonse&family=Chelsea+Market&family=Merienda:wght@300..900&family=Mouse+Memoirs&family=Ranchers&family=Walter+Turncoat&display=swap');
+@media (max-width: 768px) {
+  h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
 
+  .buttons button {
+    width: 80%;
+  }
+}
+@media (max-width: 768px) {
+  .portfolio img {
+    width: 100%;
+    height: auto;
+  }
+}
+@media (max-width: 768px) {
+  section {
+    padding: 20px;
+  }
+}
 
 
 body {
